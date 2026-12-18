@@ -1,0 +1,422 @@
+{
+  "mode": "full",
+  "dataset": "Free Spoken Digit Dataset",
+  "revision": "26eb9aaf76e81b692f806f9140c2d2777410d7a1",
+  "numpy_version": "2.2.6",
+  "split_sizes": {
+    "train": 2000,
+    "validation": 500,
+    "test": 500
+  },
+  "split_speakers": {
+    "train": [
+      "george",
+      "lucas",
+      "theo",
+      "yweweler"
+    ],
+    "validation": [
+      "nicolas"
+    ],
+    "test": [
+      "jackson"
+    ]
+  },
+  "feature_config": {
+    "sample_rate": 8000,
+    "coefficients": 13,
+    "hop_length": 160,
+    "max_frames": 50,
+    "median_frames": 17.0,
+    "truncated": 3
+  },
+  "settings": {
+    "smoke": false,
+    "epochs": 15,
+    "batch_size": 32,
+    "learning_rate": 0.001,
+    "patience": 5,
+    "seed": 42,
+    "hidden": 32,
+    "classes": 10,
+    "gradient_clip": 5.0
+  },
+  "best_epoch": 6,
+  "best_validation_loss": 1.8781728057861329,
+  "training_seconds": 2.6588766000932083,
+  "test": {
+    "loss": 1.2839647006988526,
+    "accuracy": 0.528,
+    "macro_precision": 0.5760965303186666,
+    "macro_recall": 0.5280000000000001,
+    "macro_f1": 0.5260523758395882
+  },
+  "parameters": 1802,
+  "confusion_matrix": [
+    [
+      33,
+      0,
+      0,
+      0,
+      17,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      11,
+      27,
+      2,
+      0,
+      5,
+      0,
+      0,
+      4,
+      0,
+      1
+    ],
+    [
+      15,
+      0,
+      34,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      24,
+      0,
+      0,
+      2,
+      0,
+      24,
+      0
+    ],
+    [
+      2,
+      0,
+      0,
+      0,
+      47,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      13,
+      0,
+      0,
+      4,
+      24,
+      0,
+      8,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      1,
+      23,
+      26,
+      0,
+      0,
+      0
+    ],
+    [
+      2,
+      28,
+      0,
+      0,
+      1,
+      0,
+      0,
+      15,
+      0,
+      4
+    ],
+    [
+      0,
+      0,
+      0,
+      30,
+      0,
+      0,
+      0,
+      0,
+      20,
+      0
+    ],
+    [
+      5,
+      16,
+      0,
+      0,
+      4,
+      0,
+      0,
+      11,
+      0,
+      14
+    ]
+  ],
+  "classification_report": [
+    {
+      "digit": 0,
+      "precision": 0.4852941176470588,
+      "recall": 0.66,
+      "f1": 0.5593220338983051,
+      "support": 50
+    },
+    {
+      "digit": 1,
+      "precision": 0.32142857142857145,
+      "recall": 0.54,
+      "f1": 0.4029850746268657,
+      "support": 50
+    },
+    {
+      "digit": 2,
+      "precision": 0.9444444444444444,
+      "recall": 0.68,
+      "f1": 0.7906976744186047,
+      "support": 50
+    },
+    {
+      "digit": 3,
+      "precision": 0.4444444444444444,
+      "recall": 0.48,
+      "f1": 0.4615384615384615,
+      "support": 50
+    },
+    {
+      "digit": 4,
+      "precision": 0.5875,
+      "recall": 0.94,
+      "f1": 0.7230769230769232,
+      "support": 50
+    },
+    {
+      "digit": 5,
+      "precision": 0.5,
+      "recall": 0.48,
+      "f1": 0.4897959183673469,
+      "support": 50
+    },
+    {
+      "digit": 6,
+      "precision": 0.9285714285714286,
+      "recall": 0.52,
+      "f1": 0.6666666666666666,
+      "support": 50
+    },
+    {
+      "digit": 7,
+      "precision": 0.39473684210526316,
+      "recall": 0.3,
+      "f1": 0.34090909090909094,
+      "support": 50
+    },
+    {
+      "digit": 8,
+      "precision": 0.45454545454545453,
+      "recall": 0.4,
+      "f1": 0.4255319148936171,
+      "support": 50
+    },
+    {
+      "digit": 9,
+      "precision": 0.7,
+      "recall": 0.28,
+      "f1": 0.4,
+      "support": 50
+    }
+  ],
+  "gradient_check": [
+    {
+      "parameter": "Wxh",
+      "elements": 12,
+      "analytical_norm": 0.22455966803841057,
+      "numerical_norm": 0.22455966803909086,
+      "relative_error": 6.374494526048985e-11,
+      "max_absolute_error": 1.8809398049518533e-11
+    },
+    {
+      "parameter": "Whh",
+      "elements": 16,
+      "analytical_norm": 0.11715053289905866,
+      "numerical_norm": 0.11715053290193765,
+      "relative_error": 1.0405711549077021e-10,
+      "max_absolute_error": 1.311645930757166e-11
+    },
+    {
+      "parameter": "Why",
+      "elements": 12,
+      "analytical_norm": 0.33379279676415663,
+      "numerical_norm": 0.3337927967623675,
+      "relative_error": 2.3924401127997896e-11,
+      "max_absolute_error": 9.44407052561047e-12
+    },
+    {
+      "parameter": "bh",
+      "elements": 4,
+      "analytical_norm": 0.14875622324515045,
+      "numerical_norm": 0.14875622323967097,
+      "relative_error": 2.538844054250883e-11,
+      "max_absolute_error": 4.943469245066723e-12
+    },
+    {
+      "parameter": "by",
+      "elements": 3,
+      "analytical_norm": 0.11895459972981552,
+      "numerical_norm": 0.1189545997288941,
+      "relative_error": 6.767592803122445e-11,
+      "max_absolute_error": 1.4646839296972303e-11
+    }
+  ],
+  "example_predictions": [
+    {
+      "file": "0_jackson_0.wav",
+      "true_digit": 0,
+      "predicted_digit": 0
+    },
+    {
+      "file": "1_jackson_0.wav",
+      "true_digit": 1,
+      "predicted_digit": 0
+    },
+    {
+      "file": "2_jackson_0.wav",
+      "true_digit": 2,
+      "predicted_digit": 0
+    },
+    {
+      "file": "3_jackson_0.wav",
+      "true_digit": 3,
+      "predicted_digit": 8
+    },
+    {
+      "file": "4_jackson_0.wav",
+      "true_digit": 4,
+      "predicted_digit": 4
+    },
+    {
+      "file": "5_jackson_0.wav",
+      "true_digit": 5,
+      "predicted_digit": 5
+    },
+    {
+      "file": "6_jackson_0.wav",
+      "true_digit": 6,
+      "predicted_digit": 6
+    },
+    {
+      "file": "7_jackson_0.wav",
+      "true_digit": 7,
+      "predicted_digit": 1
+    },
+    {
+      "file": "8_jackson_0.wav",
+      "true_digit": 8,
+      "predicted_digit": 3
+    },
+    {
+      "file": "9_jackson_0.wav",
+      "true_digit": 9,
+      "predicted_digit": 7
+    }
+  ],
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.179698543548584,
+      "train_accuracy": 0.1965,
+      "validation_loss": 2.295640594482422,
+      "validation_accuracy": 0.182
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.756988327026367,
+      "train_accuracy": 0.362,
+      "validation_loss": 2.0779313793182372,
+      "validation_accuracy": 0.248
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.4267874298095704,
+      "train_accuracy": 0.4725,
+      "validation_loss": 1.993236042022705,
+      "validation_accuracy": 0.268
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2041525211334227,
+      "train_accuracy": 0.568,
+      "validation_loss": 1.9597167978286743,
+      "validation_accuracy": 0.28
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.0404693508148193,
+      "train_accuracy": 0.6425,
+      "validation_loss": 1.9125145320892334,
+      "validation_accuracy": 0.28
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.9240853137969971,
+      "train_accuracy": 0.6935,
+      "validation_loss": 1.8781728057861329,
+      "validation_accuracy": 0.288
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.8378230233192444,
+      "train_accuracy": 0.711,
+      "validation_loss": 1.90436066532135,
+      "validation_accuracy": 0.294
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.7745429372787476,
+      "train_accuracy": 0.742,
+      "validation_loss": 2.088123342514038,
+      "validation_accuracy": 0.264
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.7195784616470337,
+      "train_accuracy": 0.769,
+      "validation_loss": 2.1037737617492676,
+      "validation_accuracy": 0.254
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.6714246654510498,
+      "train_accuracy": 0.782,
+      "validation_loss": 2.1333598337173463,
+      "validation_accuracy": 0.266
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.6278303580284119,
+      "train_accuracy": 0.804,
+      "validation_loss": 2.417811616897583,
+      "validation_accuracy": 0.204
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "dataset": "fancyzhx/ag_news",
+  "mode": "full",
+  "device": "cpu",
+  "torch_version": "2.8.0+cpu",
+  "classes": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "split_sizes": {
+    "train": 108000,
+    "validation": 12000,
+    "test": 7600
+  },
+  "settings": {
+    "smoke": false,
+    "seed": 42,
+    "epochs": 4,
+    "batch_size": 256,
+    "threads": 4,
+    "length": 48,
+    "vocab_limit": 20000,
+    "embedding_dim": 32,
+    "channels": 24,
+    "dropout": 0.3,
+    "learning_rate": 0.003,
+    "dataset_revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+    "device": "auto"
+  },
+  "model_config": {
+    "vocab_size": 20000,
+    "length": 48,
+    "embedding_dim": 32,
+    "channels": 24,
+    "dropout": 0.3
+  },
+  "models": {
+    "baseline": {
+      "metrics": {
+        "accuracy": 0.9102631578947369,
+        "macro_precision": 0.9100103531370339,
+        "macro_recall": 0.9102631578947369,
+        "macro_f1": 0.9100768314249468,
+        "test_loss": 0.28076300639855234,
+        "parameters": 640132,
+        "training_seconds": 28.399141100002453,
+        "best_epoch": 4,
+        "best_validation_loss": 0.2693071313301722
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7946590321593815,
+          "train_accuracy": 0.7105,
+          "validation_loss": 0.3906481177806854,
+          "validation_accuracy": 0.8759166666666667
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.36244397493645,
+          "train_accuracy": 0.8822129629629629,
+          "validation_loss": 0.3076250360409419,
+          "validation_accuracy": 0.9035833333333333
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2974020194124292,
+          "train_accuracy": 0.9044537037037037,
+          "validation_loss": 0.28198335619767506,
+          "validation_accuracy": 0.9105
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.26450868389341564,
+          "train_accuracy": 0.914212962962963,
+          "validation_loss": 0.2693071313301722,
+          "validation_accuracy": 0.91425
+        }
+      ],
+      "classification_report": {
+        "World": {
+          "precision": 0.920515574650913,
+          "recall": 0.9021052631578947,
+          "f1-score": 0.911217437533227,
+          "support": 1900.0
+        },
+        "Sports": {
+          "precision": 0.9542886492039034,
+          "recall": 0.9778947368421053,
+          "f1-score": 0.9659474915518586,
+          "support": 1900.0
+        },
+        "Business": {
+          "precision": 0.8755274261603375,
+          "recall": 0.8736842105263158,
+          "f1-score": 0.8746048472075869,
+          "support": 1900.0
+        },
+        "Sci/Tech": {
+          "precision": 0.8897097625329815,
+          "recall": 0.8873684210526316,
+          "f1-score": 0.8885375494071146,
+          "support": 1900.0
+        },
+        "accuracy": 0.9102631578947369,
+        "macro avg": {
+          "precision": 0.9100103531370339,
+          "recall": 0.9102631578947369,
+          "f1-score": 0.9100768314249468,
+          "support": 7600.0
+        },
+        "weighted avg": {
+          "precision": 0.9100103531370338,
+          "recall": 0.9102631578947369,
+          "f1-score": 0.9100768314249468,
+          "support": 7600.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1714,
+          59,
+          86,
+          41
+        ],
+        [
+          24,
+          1858,
+          13,
+          5
+        ],
+        [
+          63,
+          14,
+          1660,
+          163
+        ],
+        [
+          61,
+          16,
+          137,
+          1686
+        ]
+      ]
+    },
+    "cnn": {
+      "metrics": {
+        "accuracy": 0.9057894736842105,
+        "macro_precision": 0.9057658626019651,
+        "macro_recall": 0.9057894736842105,
+        "macro_f1": 0.9056159674796769,
+        "test_loss": 0.28959756615914795,
+        "parameters": 649580,
+        "training_seconds": 105.7295936999144,
+        "best_epoch": 4,
+        "best_validation_loss": 0.2765556271076202
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.7829012059635586,
+          "train_accuracy": 0.6787407407407408,
+          "validation_loss": 0.3878518175284068,
+          "validation_accuracy": 0.868
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3710133438640171,
+          "train_accuracy": 0.8724259259259259,
+          "validation_loss": 0.3089234987894694,
+          "validation_accuracy": 0.89675
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.2879015330032066,
+          "train_accuracy": 0.9042685185185185,
+          "validation_loss": 0.28291087146600086,
+          "validation_accuracy": 0.9070833333333334
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.24497116744076763,
+          "train_accuracy": 0.9183240740740741,
+          "validation_loss": 0.2765556271076202,
+          "validation_accuracy": 0.906
+        }
+      ],
+      "classification_report": {
+        "World": {
+          "precision": 0.9043615344193379,
+          "recall": 0.9057894736842105,
+          "f1-score": 0.905074940836182,
+          "support": 1900.0
+        },
+        "Sports": {
+          "precision": 0.9547581903276131,
+          "recall": 0.9663157894736842,
+          "f1-score": 0.9605022233847763,
+          "support": 1900.0
+        },
+        "Business": {
+          "precision": 0.8932893289328933,
+          "recall": 0.8547368421052631,
+          "f1-score": 0.8735879505110274,
+          "support": 1900.0
+        },
+        "Sci/Tech": {
+          "precision": 0.8706543967280164,
+          "recall": 0.8963157894736842,
+          "f1-score": 0.883298755186722,
+          "support": 1900.0
+        },
+        "accuracy": 0.9057894736842105,
+        "macro avg": {
+          "precision": 0.9057658626019651,
+          "recall": 0.9057894736842105,
+          "f1-score": 0.9056159674796769,
+          "support": 7600.0
+        },
+        "weighted avg": {
+          "precision": 0.9057658626019651,
+          "recall": 0.9057894736842105,
+          "f1-score": 0.905615967479677,
+          "support": 7600.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1721,
+          57,
+          65,
+          57
+        ],
+        [
+          35,
+          1836,
+          12,
+          17
+        ],
+        [
+          83,
+          14,
+          1624,
+          179
+        ],
+        [
+          64,
+          16,
+          117,
+          1703
+        ]
+      ]
+    },
+    "gated_cnn": {
+      "metrics": {
+        "accuracy": 0.905921052631579,
+        "macro_precision": 0.9058863335169549,
+        "macro_recall": 0.905921052631579,
+        "macro_f1": 0.9057475702611083,
+        "test_loss": 0.28927847341487284,
+        "parameters": 658868,
+        "training_seconds": 157.79877490003128,
+        "best_epoch": 4,
+        "best_validation_loss": 0.27076160041491193
+      },
+      "history": [
+        {
+          "epoch": 1,
+          "train_loss": 0.749849055369695,
+          "train_accuracy": 0.6948611111111112,
+          "validation_loss": 0.38453763151168824,
+          "validation_accuracy": 0.8690833333333333
+        },
+        {
+          "epoch": 2,
+          "train_loss": 0.3764348417388068,
+          "train_accuracy": 0.8707777777777778,
+          "validation_loss": 0.305630957086881,
+          "validation_accuracy": 0.8966666666666666
+        },
+        {
+          "epoch": 3,
+          "train_loss": 0.29370844449820344,
+          "train_accuracy": 0.9017222222222222,
+          "validation_loss": 0.28169626514116924,
+          "validation_accuracy": 0.9075833333333333
+        },
+        {
+          "epoch": 4,
+          "train_loss": 0.24896420681918108,
+          "train_accuracy": 0.9169814814814815,
+          "validation_loss": 0.27076160041491193,
+          "validation_accuracy": 0.9091666666666667
+        }
+      ],
+      "classification_report": {
+        "World": {
+          "precision": 0.908995265649658,
+          "recall": 0.9094736842105263,
+          "f1-score": 0.909234411996843,
+          "support": 1900.0
+        },
+        "Sports": {
+          "precision": 0.953198127925117,
+          "recall": 0.9647368421052631,
+          "f1-score": 0.9589327753073502,
+          "support": 1900.0
+        },
+        "Business": {
+          "precision": 0.8912087912087913,
+          "recall": 0.8536842105263158,
+          "f1-score": 0.8720430107526882,
+          "support": 1900.0
+        },
+        "Sci/Tech": {
+          "precision": 0.8701431492842536,
+          "recall": 0.8957894736842106,
+          "f1-score": 0.8827800829875518,
+          "support": 1900.0
+        },
+        "accuracy": 0.905921052631579,
+        "macro avg": {
+          "precision": 0.9058863335169549,
+          "recall": 0.905921052631579,
+          "f1-score": 0.9057475702611083,
+          "support": 7600.0
+        },
+        "weighted avg": {
+          "precision": 0.905886333516955,
+          "recall": 0.905921052631579,
+          "f1-score": 0.9057475702611083,
+          "support": 7600.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          1728,
+          53,
+          69,
+          50
+        ],
+        [
+          38,
+          1833,
+          12,
+          17
+        ],
+        [
+          73,
+          18,
+          1622,
+          187
+        ],
+        [
+          62,
+          19,
+          117,
+          1702
+        ]
+      ]
+    }
+  },
+  "ablation_gated_minus_ungated": {
+    "accuracy": 0.00013157894736848252,
+    "macro_precision": 0.00012047091498978979,
+    "macro_recall": 0.00013157894736848252,
+    "macro_f1": 0.000131602781431428,
+    "parameters": 9288,
+    "training_seconds": 52.06918120011687
+  }
+}

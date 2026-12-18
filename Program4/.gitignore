@@ -1,0 +1,10 @@
+/data/
+/.venv/
+/.cache/
+/results/smoke/
+__pycache__/
+*.py[cod]
+*.npz
+*.wav
+.env
+.env.*

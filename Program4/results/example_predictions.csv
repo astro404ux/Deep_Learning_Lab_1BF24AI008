@@ -1,0 +1,11 @@
+file,true_digit,predicted_digit
+0_jackson_0.wav,0,0
+1_jackson_0.wav,1,0
+2_jackson_0.wav,2,0
+3_jackson_0.wav,3,8
+4_jackson_0.wav,4,4
+5_jackson_0.wav,5,5
+6_jackson_0.wav,6,6
+7_jackson_0.wav,7,1
+8_jackson_0.wav,8,3
+9_jackson_0.wav,9,7

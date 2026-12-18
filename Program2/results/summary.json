@@ -1,0 +1,46 @@
+git{
+  "Plain + BN + Aug": {
+    "params": 685994,
+    "final_test_acc": 0.624,
+    "best_test_acc": 0.624,
+    "final_train_acc": 0.6278,
+    "time_sec": 588.1
+  },
+  "Residual + BN + Aug": {
+    "params": 696618,
+    "final_test_acc": 0.641,
+    "best_test_acc": 0.641,
+    "final_train_acc": 0.706,
+    "time_sec": 627.7
+  },
+  "Plain, no BN + Aug": {
+    "params": 685066,
+    "final_test_acc": 0.118,
+    "best_test_acc": 0.118,
+    "final_train_acc": 0.105,
+    "time_sec": 1713.0
+  },
+  "Residual + BN, no Aug": {
+    "params": 696618,
+    "final_test_acc": 0.602,
+    "best_test_acc": 0.617,
+    "final_train_acc": 0.937,
+    "time_sec": 638.8
+  },
+  "MobileNetV2 - Frozen features": {
+    "params_total": 2236682,
+    "params_trainable": 12810,
+    "final_test_acc": 0.82,
+    "best_test_acc": 0.82,
+    "final_train_acc": 0.8446,
+    "time_sec": 266.3
+  },
+  "MobileNetV2 - Partial fine-tuning": {
+    "params_total": 2236682,
+    "params_trainable": 1538890,
+    "final_test_acc": 0.844,
+    "best_test_acc": 0.853,
+    "final_train_acc": 0.9182,
+    "time_sec": 269.4
+  }
+}

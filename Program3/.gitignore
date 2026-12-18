@@ -1,0 +1,12 @@
+/.venv/
+/venv/
+/.cache/
+/data/
+/results/checkpoints/
+/results/smoke/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.env
+.env.*
